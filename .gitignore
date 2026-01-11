@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Video files (optional - remove if you want to include them)
+# *.mov
+# *.mp4
+
+# Environment files with secrets
+frontend/.env
+
+# Build outputs
+frontend/build/
